@@ -23,7 +23,7 @@ public abstract class BaseTest {
     static void setUp() {
         try {
 
-            String remoteUrl = getEnvOrDefault("SELENIUM_REMOTE_URL", DEFAULT_REMOTE_URL);
+            String remoteUrl = getEnvOrDefault("hubUrl", DEFAULT_REMOTE_URL);
             String testiniumKey = getEnvOrDefault("TESTINIUM_KEY", "varsayilan_deger");
 
             ChromeOptions options = new ChromeOptions();
