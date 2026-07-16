@@ -17,7 +17,7 @@ public abstract class BaseTest {
 
     protected static WebDriver driver;
 
-    private static final String DEFAULT_REMOTE_URL = "http://localhost:4444/wd/hub";
+    private static final String DEFAULT_REMOTE_URL = "http://172.25.1.110:4444/wd/hub";
 
     @BeforeAll
     static void setUp() {
